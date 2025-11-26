@@ -14,5 +14,6 @@ ENDCLASS.
 CLASS zcl_ls_git_demo IMPLEMENTATION.
     method sayHello.
       DATA: lv_test type abap_bool.
+      lv_test = abap_false.
     endMETHOD.
 ENDCLASS.
