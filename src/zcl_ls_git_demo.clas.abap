@@ -1,0 +1,18 @@
+CLASS zcl_ls_git_demo DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
+
+  PUBLIC SECTION.
+  PROTECTED SECTION.
+  PRIVATE SECTION.
+  methods: sayHello.
+ENDCLASS.
+
+
+
+CLASS zcl_ls_git_demo IMPLEMENTATION.
+    method sayHello.
+
+    endMETHOD.
+ENDCLASS.
